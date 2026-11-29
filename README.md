@@ -67,7 +67,7 @@
 - [x] Big-Theta
 - [x] Big-Omega
 - [x] Best Case
-- [ ] Average Case
+- [x] Average Case
 - [ ] Worst Case
 - [ ] Auxiliary Space
 - [ ] Input Space
@@ -222,33 +222,33 @@
 ### Module 5: Java OOPs & Core Concepts
 
 #### Classes & Objects Foundation
-[x] Classes and Objects
-[x] Memory Allocation (Heap vs Stack)
-[x] new Keyword & Garbage Collection Basics
-[x] Constructors (Default, Parameterized, Copy)
-[x] this Keyword
-[x] Wrapper Classes (Integer vs int, Character vs char)
-[x] Autoboxing & Unboxing
+- [x] Classes and Objects
+- [x] Memory Allocation (Heap vs Stack)
+- [x] new Keyword & Garbage Collection Basics
+- [x] Constructors (Default, Parameterized, Copy)
+- [x] this Keyword
+- [x] Wrapper Classes (Integer vs int, Character vs char)
+- [x] Autoboxing & Unboxing
 
 #### The 4 Pillars of OOP
 
-[ ] Encapsulation & Data Hiding
-[ ] Access Modifiers (private, public, protected, default)
-[ ] Getters and Setters
-[ ] Inheritance (Single, Multilevel, Hierarchical)
-[ ] super Keyword & Constructor Chaining
-[ ] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
-[ ] Dynamic Method Dispatch
-[ ] Abstraction (Abstract Classes vs Interfaces)
-[ ] Multiple Inheritance using Interfaces
+- [ ] Encapsulation & Data Hiding
+- [ ] Access Modifiers (private, public, protected, default)
+- [ ] Getters and Setters
+- [ ] Inheritance (Single, Multilevel, Hierarchical)
+- [ ] super Keyword & Constructor Chaining
+- [ ] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
+- [ ] Dynamic Method Dispatch
+- [ ] Abstraction (Abstract Classes vs Interfaces)
+- [ ] Multiple Inheritance using Interfaces
 
 #### Crucial Java Keywords & Concepts
 
-[ ] static Keyword (Variables, Methods, Blocks, Nested Classes)
-[ ] final Keyword (Variables, Methods, Classes)
-[ ] Packages & Imports
-[ ] Exception Handling (try, catch, finally, throw, throws)
-[ ] Generics in Java (Prerequisite for Collections like <Integer>, <String>)
+- [ ] static Keyword (Variables, Methods, Blocks, Nested Classes)
+- [ ] final Keyword (Variables, Methods, Classes)
+- [ ] Packages & Imports
+- [ ] Exception Handling (try, catch, finally, throw, throws)
+- [ ] Generics in Java (Prerequisite for Collections like <Integer>, <String>)
 
 
 ## 🔵 Phase 3: Java Toolkit & Strings (Most Asked in Interviews)
