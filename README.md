@@ -68,7 +68,7 @@
 - [x] Big-Omega
 - [x] Best Case
 - [x] Average Case
-- [ ] Worst Case
+- [x] Worst Case
 - [ ] Auxiliary Space
 - [ ] Input Space
 - [ ] Complexity of Loops
