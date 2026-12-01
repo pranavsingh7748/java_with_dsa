@@ -69,7 +69,7 @@
 - [x] Best Case
 - [x] Average Case
 - [x] Worst Case
-- [ ] Auxiliary Space
+- [x] Auxiliary Space
 - [ ] Input Space
 - [ ] Complexity of Loops
 - [ ] Complexity of Nested Loops
