@@ -71,7 +71,7 @@
 - [x] Worst Case
 - [x] Auxiliary Space
 - [x] Input Space
-- [ ] Complexity of Loops
+- [x] Complexity of Loops
 - [ ] Complexity of Nested Loops
 - [ ] Complexity of Recursion
 
