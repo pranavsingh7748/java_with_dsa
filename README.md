@@ -72,7 +72,7 @@
 - [x] Auxiliary Space
 - [x] Input Space
 - [x] Complexity of Loops
-- [ ] Complexity of Nested Loops
+- [x] Complexity of Nested Loops
 - [ ] Complexity of Recursion
 
 ---
