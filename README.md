@@ -73,7 +73,7 @@
 - [x] Input Space
 - [x] Complexity of Loops
 - [x] Complexity of Nested Loops
-- [ ] Complexity of Recursion
+- [x] Complexity of Recursion
 
 ---
 
