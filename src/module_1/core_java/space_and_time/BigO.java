@@ -25,15 +25,5 @@ BIG-O (O)       = Upper Bound
 //Remember: Big-O = Upper Bound.
 
 
-    /*
-BIG-THETA (Θ)  = Tight Bound
-                  Upper aur lower dono same growth ko represent karte hain.
 
-Example:
-Single loop running n times:
-
-O(n)
-Ω(n)
-Θ(n)
-*/
 
