@@ -26,9 +26,6 @@ BIG-O (O)       = Upper Bound
 
 
     /*
-BIG-OMEGA (Ω)  = Lower Bound
-                  Algorithm ki growth minimum kis rate se badhti hai.
-
 BIG-THETA (Θ)  = Tight Bound
                   Upper aur lower dono same growth ko represent karte hain.
 
