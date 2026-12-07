@@ -1,14 +1,14 @@
 package module_1.core_java.space_and_time.ComplexityofLoops;
 
-public class O1 {
+public class O_n {
     public static void main(String[] args) {
-        for (int i = 0; i < 5; i++) {
+        int n = 90;
+        for (int i = 0; i < n; i++) {
             System.out.println(i);
         }
     }
 }
 
-
-// Loop fixed 5 times chalega.
-//- Time: O(1)
+// Loop n times chalega.
+//- Time: O(n)
 //- Auxiliary Space: O(1)
