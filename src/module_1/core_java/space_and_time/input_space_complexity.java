@@ -13,3 +13,5 @@ public class input_space_complexity {
                 }
     }
 }
+
+// Input Space Complexity: O(n)
