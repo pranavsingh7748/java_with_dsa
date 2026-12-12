@@ -232,7 +232,7 @@
 
 #### The 4 Pillars of OOP
 
-- [ ] Encapsulation & Data Hiding
+- [x] Encapsulation & Data Hiding
 - [ ] Access Modifiers (private, public, protected, default)
 - [ ] Getters and Setters
 - [ ] Inheritance (Single, Multilevel, Hierarchical)
