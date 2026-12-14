@@ -234,7 +234,7 @@
 
 - [x] Encapsulation & Data Hiding
 - [x] Access Modifiers (private, public, protected, default)
-- [ ] Getters and Setters
+- [x] Getters and Setters
 - [ ] Inheritance (Single, Multilevel, Hierarchical)
 - [ ] super Keyword & Constructor Chaining
 - [ ] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
