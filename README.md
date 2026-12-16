@@ -236,7 +236,7 @@
 - [x] Access Modifiers (private, public, protected, default)
 - [x] Getters and Setters
 - [x] Inheritance (Single, Multilevel, Hierarchical)
-- [ ] super Keyword & Constructor Chaining
+- [x] super Keyword & Constructor Chaining
 - [ ] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
 - [ ] Dynamic Method Dispatch
 - [ ] Abstraction (Abstract Classes vs Interfaces)
