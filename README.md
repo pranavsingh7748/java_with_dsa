@@ -237,7 +237,7 @@
 - [x] Getters and Setters
 - [x] Inheritance (Single, Multilevel, Hierarchical)
 - [x] super Keyword & Constructor Chaining
-- [ ] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
+- [x] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
 - [ ] Dynamic Method Dispatch
 - [ ] Abstraction (Abstract Classes vs Interfaces)
 - [ ] Multiple Inheritance using Interfaces
