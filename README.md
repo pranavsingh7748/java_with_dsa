@@ -238,7 +238,7 @@
 - [x] Inheritance (Single, Multilevel, Hierarchical)
 - [x] super Keyword & Constructor Chaining
 - [x] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
-- [ ] Dynamic Method Dispatch
+- [x] Dynamic Method Dispatch
 - [ ] Abstraction (Abstract Classes vs Interfaces)
 - [ ] Multiple Inheritance using Interfaces
 
