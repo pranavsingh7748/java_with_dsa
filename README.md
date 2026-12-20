@@ -239,7 +239,7 @@
 - [x] super Keyword & Constructor Chaining
 - [x] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
 - [x] Dynamic Method Dispatch
-- [ ] Abstraction (Abstract Classes vs Interfaces)
+- [x] Abstraction (Abstract Classes vs Interfaces)
 - [ ] Multiple Inheritance using Interfaces
 
 #### Crucial Java Keywords & Concepts
