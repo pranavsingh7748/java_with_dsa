@@ -240,7 +240,7 @@
 - [x] Polymorphism (Compile-time / Overloading & Run-time / Overriding)
 - [x] Dynamic Method Dispatch
 - [x] Abstraction (Abstract Classes vs Interfaces)
-- [ ] Multiple Inheritance using Interfaces
+- [x] Multiple Inheritance using Interfaces
 
 #### Crucial Java Keywords & Concepts
 
