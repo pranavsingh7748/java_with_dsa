@@ -244,7 +244,7 @@
 
 #### Crucial Java Keywords & Concepts
 
-- [ ] static Keyword (Variables, Methods, Blocks, Nested Classes)
+- [x] static Keyword (Variables, Methods, Blocks, Nested Classes)
 - [ ] final Keyword (Variables, Methods, Classes)
 - [ ] Packages & Imports
 - [ ] Exception Handling (try, catch, finally, throw, throws)
