@@ -132,8 +132,8 @@
 #### Sliding Window
 - [x] Fixed Window
 - [x] Variable Window
-- [ ] Maximum / Minimum Window
-- [ ] Window Sum
+- [x] Maximum / Minimum Window
+- [x] Window Sum
 
 #### Subarrays & Subsets
 - [x] Subarray
