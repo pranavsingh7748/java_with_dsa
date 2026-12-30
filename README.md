@@ -160,7 +160,7 @@
 - [x] Insertion Sort
 
 #### Advanced Sorting
-- [ ] Merge Sort
+- [x] Merge Sort
 - [ ] Quick Sort
 - [ ] Counting Sort
 - [ ] Radix Sort
