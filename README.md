@@ -163,7 +163,7 @@
 - [x] Merge Sort
 - [x] Quick Sort
 - [x] Counting Sort
-- [ ] Radix Sort
+- [x] Radix Sort
 - [ ] Bucket Sort
 - [ ] Heap Sort
 
