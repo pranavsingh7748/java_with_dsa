@@ -162,7 +162,7 @@
 #### Advanced Sorting
 - [x] Merge Sort
 - [x] Quick Sort
-- [ ] Counting Sort
+- [x] Counting Sort
 - [ ] Radix Sort
 - [ ] Bucket Sort
 - [ ] Heap Sort
